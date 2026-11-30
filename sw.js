@@ -2,7 +2,7 @@
  * ★ index.html などを更新して公開するときは、下の VERSION を必ず上げてください。
  *   （例: 'v1' → 'v2'）上げると新しいキャッシュが作られ、古いキャッシュは自動で削除されます。
  */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE_PREFIX = 'swipe-';
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 
@@ -10,9 +10,9 @@ const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-512-maskable.png'
+  './icon-192.png',
+  './icon-512.png',
+  './icon-512-maskable.png'
 ];
 
 self.addEventListener('install', (event) => {
