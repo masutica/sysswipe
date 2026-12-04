@@ -2,7 +2,7 @@
  * ★ index.html などを更新して公開するときは、下の VERSION を必ず上げてください。
  *   （例: 'v1' → 'v2'）上げると新しいキャッシュが作られ、古いキャッシュは自動で削除されます。
  */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE_PREFIX = 'swipe-';
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 
